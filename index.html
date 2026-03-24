@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delconsult Contabilidade</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0d0d0d;
+  color: #fff;
+}
+
+/* NAVBAR */
+header {
+  background: #111;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  color: #c0c0c0;
+  font-size: 20px;
+}
+
+nav {
+  display: none;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.9)),
+              url('https://images.unsplash.com/photo-1554224155-6726b3ff858f');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero h2 {
+  font-size: 28px;
+  color: #c0c0c0;
+}
+
+.hero p {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+/* BOTÃO PRINCIPAL (FOCO TOTAL) */
+.btn-main {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 25px;
+  border-radius: 40px;
+  background: linear-gradient(45deg, #c0c0c0, #ffffff);
+  color: #000;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 16px;
+  box-shadow: 0 0 15px rgba(192,192,192,0.5);
+  transition: 0.3s;
+}
+
+.btn-main:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(255,255,255,0.7);
+}
+
+/* SERVIÇOS */
+.services {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.services h2 {
+  color: #c0c0c0;
+  margin-bottom: 25px;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #333;
+}
+
+/* PROCESSO */
+.process {
+  padding: 40px 20px;
+  background: #111;
+  text-align: center;
+}
+
+.process h2 {
+  color: #c0c0c0;
+  margin-bottom: 20px;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.step {
+  border: 1px solid #333;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* CTA FINAL */
+.cta {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  background: #000;
+  padding: 20px;
+  text-align: center;
+  color: #888;
+}
+
+/* ===================== */
+/* RESPONSIVO (DESKTOP) */
+/* ===================== */
+@media(min-width: 768px){
+
+  nav {
+    display: block;
+  }
+
+  nav a {
+    color: #ccc;
+    text-decoration: none;
+    margin-left: 20px;
+  }
+
+  nav a:hover {
+    color: #fff;
+  }
+
+  .hero h2 {
+    font-size: 48px;
+  }
+
+  .hero p {
+    font-size: 18px;
+  }
+
+  .btn-main {
+    font-size: 18px;
+    padding: 18px 40px;
+  }
+
+  .cards {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .card {
+    width: 220px;
+  }
+
+  .steps {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .step {
+    width: 220px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Delconsult</h1>
+  <nav>
+    <a href="#">Início</a>
+    <a href="#">Serviços</a>
+    <a href="#">Contato</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>Resolva seu Imposto de Renda sem dor de cabeça</h2>
+    <p>Atendimento rápido, seguro e 100% online</p>
+
+    <a href="#" class="btn-main">
+      Declare Agora o Seu Imposto de Renda
+    </a>
+  </div>
+</section>
+
+<section class="services">
+  <h2>O que fazemos</h2>
+  <div class="cards">
+    <div class="card">Declaração de Imposto de Renda</div>
+    <div class="card">Abertura de Empresa</div>
+    <div class="card">Consultoria Contábil</div>
+    <div class="card">Regularização Fiscal</div>
+  </div>
+</section>
+
+<section class="process">
+  <h2>Como funciona</h2>
+  <div class="steps">
+    <div class="step">1. Você entra em contato</div>
+    <div class="step">2. Envia seus dados</div>
+    <div class="step">3. Analisamos tudo</div>
+    <div class="step">4. Declaração pronta e enviada</div>
+  </div>
+</section>
+
+<section class="cta">
+  <a href="#" class="btn-main">
+    Declare Agora o Seu Imposto de Renda
+  </a>
+</section>
+
+<footer>
+  <p>© 2026 Delconsult Contabilidade</p>
+</footer>
+
+</body>
+</html>
